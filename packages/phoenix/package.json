@@ -1,0 +1,39 @@
+{
+  "name": "@corebase-so/phoenix",
+  "version": "2.0.0",
+  "description": "Phoenix channels client used by @corebase-so/realtime-js.",
+  "keywords": [
+    "corebase",
+    "phoenix",
+    "websocket"
+  ],
+  "homepage": "https://corebase.so",
+  "license": "MIT",
+  "author": "Chris McCord <chris@chrismccord.com> (https://www.phoenixframework.org)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "module": "./priv/static/phoenix.mjs",
+  "main": "./priv/static/phoenix.cjs.js",
+  "types": "./priv/static/types/index.d.ts",
+  "unpkg": "./priv/static/phoenix.min.js",
+  "jsdelivr": "./priv/static/phoenix.min.js",
+  "exports": {
+    "import": {
+      "types": "./priv/static/types/index.d.ts",
+      "default": "./priv/static/phoenix.mjs"
+    },
+    "require": {
+      "types": "./priv/static/types/index.d.ts",
+      "default": "./priv/static/phoenix.cjs.js"
+    }
+  },
+  "files": [
+    "README.md",
+    "LICENSE.md",
+    "package.json",
+    "priv/static/*",
+    "priv/static/types/*",
+    "assets/js/phoenix/*"
+  ]
+}

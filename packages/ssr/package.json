@@ -1,0 +1,52 @@
+{
+  "name": "@corebase-so/ssr",
+  "version": "2.0.0",
+  "description": "Corebase client for server-side rendering frameworks (Next.js, SvelteKit, Remix, ...), sessions in cookies.",
+  "keywords": [
+    "corebase",
+    "Corebase",
+    "SSR",
+    "Server-Side",
+    "Rendering",
+    "Next",
+    "Next.js",
+    "NextJS",
+    "Remix",
+    "Svelte",
+    "SvelteKit",
+    "Postgres"
+  ],
+  "homepage": "https://corebase.so",
+  "license": "MIT",
+  "author": "Corebase",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/main/index.js",
+  "module": "dist/module/index.js",
+  "types": "dist/module/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.main.json",
+    "docs": "typedoc",
+    "test": "vitest",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "cookie": "^1.0.2"
+  },
+  "peerDependencies": {
+    "@corebase-so/corebase-js": "^2.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.3.0",
+    "@corebase-so/corebase-js": "2.0.0",
+    "@types/node": "^24.3.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typedoc": "^0.28.19",
+    "typescript": "^5.4.5",
+    "typescript-eslint": "^7.10.0",
+    "vitest": "^4.1.0"
+  }
+}

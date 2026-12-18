@@ -1,0 +1,7 @@
+# Versions the packages are built from. Change a line, then run
+# scripts/sync-upstream.sh to rebuild packages/ from that version.
+corebase = 2.0.0
+supabase-js = 2.119.2
+ssr = 0.12.7
+phoenix = 0.4.5
+npm-scope = corebase-so

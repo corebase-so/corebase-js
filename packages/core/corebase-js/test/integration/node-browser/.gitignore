@@ -1,0 +1,4 @@
+test-results
+playwright-report
+package-lock.json
+corebase.js

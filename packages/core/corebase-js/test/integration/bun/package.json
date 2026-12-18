@@ -1,0 +1,14 @@
+{
+  "name": "test-bun",
+  "private": true,
+  "scripts": {
+    "test": "bun test integration.test.ts",
+    "test:watch": "bun test --watch integration.test.ts"
+  },
+  "dependencies": {
+    "@corebase-so/corebase-js": "https://pkg.pr.new/@corebase-so/corebase-js@{COMMIT_HASH}"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}

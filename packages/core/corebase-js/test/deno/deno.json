@@ -1,0 +1,14 @@
+{
+  "lock": false,
+  "imports": {
+    "@corebase-so/corebase-js": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/corebase-js@{COMMIT_HASH}?target=deno",
+    "@corebase-so/corebase-js/": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/corebase-js@{COMMIT_HASH}/",
+    "@corebase-so/realtime-js": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/realtime-js@{COMMIT_HASH}?target=deno",
+    "@corebase-so/postgrest-js": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/postgrest-js@{COMMIT_HASH}?target=deno",
+    "@corebase-so/auth-js": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/auth-js@{COMMIT_HASH}?target=deno",
+    "@corebase-so/storage-js": "https://esm.sh/pr/corebase/corebase-js/@corebase-so/storage-js@{COMMIT_HASH}?target=deno"
+  },
+  "compilerOptions": {
+    "types": ["npm:@types/node"]
+  }
+}
